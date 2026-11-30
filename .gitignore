@@ -1,0 +1,7 @@
+# uncompressed raw files are re-created by R/00_download_data.R (verified copies are in data/raw_bundled/)
+data/raw/
+# intermediate results and logs are re-created by run_all.R
+output/
+.Rhistory
+.RData
+.Rproj.user/
