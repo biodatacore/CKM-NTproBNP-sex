@@ -181,6 +181,7 @@ tests/expected_tables.md         reference copy of Tables 1-5
 tests/expected_figure1_png_sha256.txt  reference checksum of Figure 1 (informational)
 output/                          (created) results .rds, logs, verification report; not tracked by git
 SHA256SUMS                       checksums of every tracked file
+LICENSE                          MIT license for the code
 ```
 
 `SHA256SUMS` checks the integrity of the files as distributed: run `sha256sum -c SHA256SUMS` on Linux, or `shasum -a 256 -c SHA256SUMS` on macOS. After a full re-run, every regenerated file has the same checksum except `figures/figure1_ntprobnp_upstaging.pdf`. Its checksum changes because the PDF embeds its creation time.
@@ -208,3 +209,9 @@ The derived file is `data/derived/ckm_ntprobnp_analytic.csv`. It has one row per
 - The public-use LMF gives the underlying cause of death only, so the outcome is CVD death, not incident heart failure.
 - The public-use LMF perturbs some follow-up information for confidentiality. Results from the restricted-use file could differ slightly.
 - The sex × age cutoff for men ≥65 years rests on 113 reference adults and is unstable.
+
+## 10. License
+
+The code is released under the MIT License; see `LICENSE`.
+
+The NHANES and NCHS Linked Mortality data are US public-domain public-use files from CDC/NCHS. The PREVENT coefficients in `data/reference/` are published values (Khan et al., Circulation 2024) obtained via the preventr R package.
